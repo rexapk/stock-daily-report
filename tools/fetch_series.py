@@ -12,12 +12,20 @@ import urllib.request
 import urllib.error
 from datetime import datetime, timezone, timedelta
 
-SYMBOL_MAP = {
-    "MU": "MU", "NVDA": "NVDA", "TSLA": "TSLA", "GOOGL": "GOOGL",
-    "SPCX": "SPCX", "ANT": "ANT",
-    "2330": "2330.TW", "0050": "0050.TW", "00878": "00878.TW",
-    "00919": "00919.TW", "00406A": "00406A.TW",
-}
+def yahoo_symbol_for(stock):
+    """Derive Yahoo symbol from a latest.json stock entry.
+
+    Taiwan market (or digit-leading symbol) -> symbol + ".TW";
+    US symbols as-is. Future additions to latest.json are auto-included.
+    """
+    symbol = (stock.get("symbol") or "").strip().upper()
+    if not symbol:
+        return None
+    if "." in symbol:
+        return symbol
+    if stock.get("market") == "台股" or symbol[0].isdigit():
+        return symbol + ".TW"
+    return symbol
 BASE = "https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range={rng}&interval={interval}"
 HEADERS = {"User-Agent": "Mozilla/5.0"}
 
@@ -72,10 +80,10 @@ def main():
     failures = []
     for stock in report.get("stocks", []):
         symbol = stock.get("symbol", "")
-        yahoo_symbol = SYMBOL_MAP.get(symbol)
+        yahoo_symbol = yahoo_symbol_for(stock)
         if not yahoo_symbol:
-            failures.append(f"{symbol}: no Yahoo mapping, kept existing")
-            print(f"{symbol}: SKIP no mapping")
+            failures.append(f"{symbol}: empty symbol, kept existing")
+            print(f"{symbol}: SKIP empty symbol")
             continue
         try:
             series = fetch_symbol_series(yahoo_symbol)

@@ -1,500 +1,590 @@
 {
- "as_of": "2027-01-01",
- "disclaimer": "彙整公開資料，標明期間與來源；不構成買賣建議，無目標價。null=無資料或無意義（虧損）。",
- "definitions": {
-  "current": "TTM（最近四季）倍數，股價為來源頁面擷取日收盤附近；forward_pe 為分析師預估 EPS 基礎",
-  "history_pe_ev_ebitda": "en.arincen.com 財年倍數：該財年末市值/EV 對該財年淨利/EBITDA，與 current 的 TTM 口徑不同，不可直接連成同一序列解讀",
-  "history_roic": "stockanalysis.com 財年 ROIC（2330 交叉 standard-equity.report，定義可能不同）",
-  "fcf_yield_pct": "FCF/EV = 100/(EV/FCF)，由 stockanalysis EV/FCF 推導並標明；非 FCF/市值口徑。歷史僅 2330 有來源，其餘不編造",
-  "etfs_skipped": "0050/00878/00919/00406A 為 ETF，無單一公司盈餘/ROIC，估值改看配息、折溢價、淨值，故略過"
- },
- "stocks": {
-  "MU": {
-   "current": {
-    "pe": 6.3,
-    "forward_pe": 3.62,
-    "peg": 0.06,
-    "ev_ebitda": 4.31,
-    "fcf_yield_pct": 13.55,
-    "roic_pct": 142.2,
-    "period": "TTM 至 2026-12（FY2027 Q1）",
-    "source": "stockanalysis.com MU statistics/ratios，擷取約 2026-12-30/31；fcf_yield 由 EV/FCF 7.38 推導"
-   },
-   "history": {
-    "pe": [
-     [
-      "FY2022",
-      7.34
-     ],
-     [
-      "FY2023",
-      null
-     ],
-     [
-      "FY2024",
-      135.74
-     ],
-     [
-      "FY2025",
-      15.94
-     ],
-     [
-      "FY2026",
-      12.71
-     ]
-    ],
-    "ev_ebitda": [
-     [
-      "FY2022",
-      3.74
-     ],
-     [
-      "FY2023",
-      35.61
-     ],
-     [
-      "FY2024",
-      12.47
-     ],
-     [
-      "FY2025",
-      7.67
-     ],
-     [
-      "FY2026",
-      9.62
-     ]
-    ],
-    "roic_pct": [
-     [
-      "FY2022",
-      19.41
-     ],
-     [
-      "FY2023",
-      -7.39
-     ],
-     [
-      "FY2024",
-      1.66
-     ],
-     [
-      "FY2025",
-      15.76
-     ],
-     [
-      "FY2026",
-      106.76
-     ]
-    ],
-    "fcf_yield_pct": []
-   },
-   "notes": "交叉核對：arincen TTM PE 6.06（股價680.02/EPS112.29，至2026-12-03）、EV/EBITDA 4.55；Finnhub PE 6.77。差異來自股價日與 EPS/EBITDA 定義。FY2023 虧損 PE 無意義=null。PEG 0.06 為周期高點盈餘暴增下數字，解讀價值低。ROIC 定義各家差異大（他源 TTM 約53%），此處用 stockanalysis 口徑。歷史來源 en.arincen.com MU ratios（2026-12-24更新）。"
+  "as_of": "2027-01-01",
+  "disclaimer": "彙整公開資料，標明期間與來源；不構成買賣建議，無目標價。null=無資料或無意義（虧損）。",
+  "definitions": {
+    "current": "TTM（最近四季）倍數，股價為來源頁面擷取日收盤附近；forward_pe 為分析師預估 EPS 基礎",
+    "history_pe_ev_ebitda": "en.arincen.com 財年倍數：該財年末市值/EV 對該財年淨利/EBITDA，與 current 的 TTM 口徑不同，不可直接連成同一序列解讀",
+    "history_roic": "stockanalysis.com 財年 ROIC（2330 交叉 standard-equity.report，定義可能不同）",
+    "fcf_yield_pct": "FCF/EV = 100/(EV/FCF)，由 stockanalysis EV/FCF 推導並標明；非 FCF/市值口徑。歷史僅 2330 有來源，其餘不編造",
+    "etfs_skipped": "0050/00878/00919/00406A 為 ETF，無單一公司盈餘/ROIC，估值改看配息、折溢價、淨值，故略過"
   },
-  "NVDA": {
-   "current": {
-    "pe": 14.49,
-    "forward_pe": 9.34,
-    "peg": 0.2,
-    "ev_ebitda": 13.18,
-    "fcf_yield_pct": 4.64,
-    "roic_pct": 134.17,
-    "period": "TTM 至 2026-10（FY2027 Q3），2026-12-31 收盤",
-    "source": "stockanalysis.com NVDA statistics，2026-12-31；fcf_yield 由 EV/FCF 21.56 推導"
-   },
-   "history": {
-    "pe": [
-     [
-      "FY2022",
-      62.68
-     ],
-     [
-      "FY2023",
-      109.09
-     ],
-     [
-      "FY2024",
-      51.83
-     ],
-     [
-      "FY2025",
-      39.9
-     ],
-     [
-      "FY2026",
-      37.83
-     ]
-    ],
-    "ev_ebitda": [
-     [
-      "FY2022",
-      54.72
-     ],
-     [
-      "FY2023",
-      81.05
-     ],
-     [
-      "FY2024",
-      43.45
-     ],
-     [
-      "FY2025",
-      33.78
-     ],
-     [
-      "FY2026",
-      31.43
-     ]
-    ],
-    "roic_pct": [
-     [
-      "FY2022",
-      65.31
-     ],
-     [
-      "FY2023",
-      29.3
-     ],
-     [
-      "FY2024",
-      118.71
-     ],
-     [
-      "FY2025",
-      190.56
-     ],
-     [
-      "FY2026",
-      136.01
-     ]
-    ],
-    "fcf_yield_pct": []
-   },
-   "notes": "財年至1月底（FY2026=2026-01-25止）。arincen TTM PE 14.61、EV/EBITDA 11.67（2026-12-26擷取），與 stockanalysis 差異為股價日/EBITDA定義。歷史 PE/EV 來源 en.arincen.com NVDA ratios；ROIC 來源 stockanalysis ratios。"
-  },
-  "TSLA": {
-   "current": {
-    "pe": 428.48,
-    "forward_pe": 183.1,
-    "peg": 5.29,
-    "ev_ebitda": 147.75,
-    "fcf_yield_pct": 0.22,
-    "roic_pct": 4.82,
-    "period": "TTM 至 2026-09，2026-12-31 收盤",
-    "source": "stockanalysis.com TSLA statistics，2026-12-31；fcf_yield 由 EV/FCF 457.53 推導"
-   },
-   "history": {
-    "pe": [
-     [
-      "FY2021",
-      188.86
-     ],
-     [
-      "FY2022",
-      30.64
-     ],
-     [
-      "FY2023",
-      52.57
-     ],
-     [
-      "FY2024",
-      181.08
-     ],
-     [
-      "FY2025",
-      376.22
-     ]
-    ],
-    "ev_ebitda": [
-     [
-      "FY2021",
-      107.39
-     ],
-     [
-      "FY2022",
-      21.49
-     ],
-     [
-      "FY2023",
-      52.83
-     ],
-     [
-      "FY2024",
-      87.61
-     ],
-     [
-      "FY2025",
-      123.13
-     ]
-    ],
-    "roic_pct": [
-     [
-      "FY2021",
-      28.75
-     ],
-     [
-      "FY2022",
-      48.12
-     ],
-     [
-      "FY2023",
-      24.18
-     ],
-     [
-      "FY2024",
-      12.85
-     ],
-     [
-      "FY2025",
-      6.65
-     ]
-    ],
-    "fcf_yield_pct": []
-   },
-   "notes": "TTM 淨利大幅下滑使 PE/EV倍數極高，倍數對盈餘小幅變動非常敏感。arincen TTM PE 391.30、EV/EBITDA 133.36（2026-12-29，股價387.39），差異為股價日。歷史來源 en.arincen.com TSLA ratios；ROIC stockanalysis ratios。"
-  },
-  "GOOGL": {
-   "current": {
-    "pe": 14.95,
-    "forward_pe": 20.74,
-    "peg": 1.31,
-    "ev_ebitda": 18.61,
-    "fcf_yield_pct": 0.57,
-    "roic_pct": 28.73,
-    "period": "TTM 至 2026-09，2026-12-29 擷取",
-    "source": "stockanalysis.com GOOGL statistics，2026-12-29；fcf_yield 由 EV/FCF 174.83 推導"
-   },
-   "history": {
-    "pe": [
-     [
-      "FY2021",
-      25.44
-     ],
-     [
-      "FY2022",
-      19.22
-     ],
-     [
-      "FY2023",
-      23.91
-     ],
-     [
-      "FY2024",
-      23.29
-     ],
-     [
-      "FY2025",
-      28.69
-     ]
-    ],
-    "ev_ebitda": [
-     [
-      "FY2021",
-      18.76
-     ],
-     [
-      "FY2022",
-      13.63
-     ],
-     [
-      "FY2023",
-      18.04
-     ],
-     [
-      "FY2024",
-      17.24
-     ],
-     [
-      "FY2025",
-      21.15
-     ]
-    ],
-    "roic_pct": [
-     [
-      "FY2021",
-      51.89
-     ],
-     [
-      "FY2022",
-      40.23
-     ],
-     [
-      "FY2023",
-      38.74
-     ],
-     [
-      "FY2024",
-      40.64
-     ],
-     [
-      "FY2025",
-      34.91
-     ]
-    ],
-    "fcf_yield_pct": []
-   },
-   "notes": "注意定義衝突：arincen TTM EV/EBITDA 10.50，與 stockanalysis 18.61 差異大，疑 EBITDA 是否含投資收益等非營業項目定義不同；current 用 stockanalysis，history 用 arincen，兩者不可直接比較。TTM 淨利含大額非營業收益使 PE 偏低、forward PE 反而較高。歷史來源 en.arincen.com GOOGL ratios；ROIC stockanalysis ratios（財年末 TTM 值）。"
-  },
-  "SPCX": {
-   "current": {
-    "pe": null,
-    "forward_pe": 49.15,
-    "peg": null,
-    "ev_ebitda": 170.02,
-    "fcf_yield_pct": null,
-    "roic_pct": null,
-    "period": "TTM 至 2026-09，2026-12-31 收盤；2026-06-12 上市",
-    "source": "stockanalysis.com SPCX statistics，擷取約 2026-12-31"
-   },
-   "history": {
-    "pe": [
-     [
-      "FY2024",
-      579.5
-     ],
-     [
-      "FY2025",
-      null
-     ]
-    ],
-    "ev_ebitda": [
-     [
-      "FY2024",
-      139.42
-     ],
-     [
-      "FY2025",
-      109.37
-     ]
-    ],
-    "roic_pct": [],
-    "fcf_yield_pct": []
-   },
-   "notes": "TTM 淨虧損（-3.43B USD），PE=n/a=null；FCF 為負，fcf_yield 不列。歷史倍數為 en.arincen.com 上市前財年重構值（非當時交易倍數，市值基礎不明），僅供參考；ROIC 無可靠來源=null。forward PE 為分析師預估基礎。"
-  },
-  "ANT": {
-   "current": {
-    "pe": null,
-    "forward_pe": 357.04,
-    "peg": null,
-    "ev_ebitda": null,
-    "fcf_yield_pct": null,
-    "roic_pct": null,
-    "period": "TTM 至 2026-09，2026-11-19 上市，擷取 2026-12-28 前後",
-    "source": "stockanalysis.com ANT statistics（PE n/a）；forward_pe 為 Seeking Alpha non-GAAP 預估口徑"
-   },
-   "history": {
-    "pe": [],
-    "ev_ebitda": [],
-    "roic_pct": [],
-    "fcf_yield_pct": []
-   },
-   "notes": "TTM 大額虧損、EBITDA 為負（各源定義差異大），PE/EV-EBITDA 無意義=null；FCF 各源正負衝突（stockanalysis EV/FCF 421.48 vs 他源 FCF -40.8B），不列 fcf_yield。上市僅約6週，無財年倍數歷史；ROIC 無可靠來源。"
-  },
-  "2330": {
-   "current": {
-    "pe": 22.06,
-    "forward_pe": 15.08,
-    "peg": 0.42,
-    "ev_ebitda": 14.63,
-    "fcf_yield_pct": 2.8,
-    "roic_pct": 64.05,
-    "period": "TTM 至 2026-09，2026-12-31 收盤（TWD）",
-    "source": "stockanalysis.com TPE:2330 statistics，2026-12-31；fcf_yield 由 EV/FCF 35.69 推導"
-   },
-   "history": {
-    "pe": [
-     [
-      "FY2021",
-      26.0
-     ],
-     [
-      "FY2022",
-      10.34
-     ],
-     [
-      "FY2023",
-      19.73
-     ],
-     [
-      "FY2024",
-      28.67
-     ],
-     [
-      "FY2025",
-      28.74
-     ]
-    ],
-    "ev_ebitda": [
-     [
-      "FY2021",
-      15.52
-     ],
-     [
-      "FY2022",
-      7.14
-     ],
-     [
-      "FY2023",
-      10.53
-     ],
-     [
-      "FY2024",
-      16.4
-     ],
-     [
-      "FY2025",
-      17.39
-     ]
-    ],
-    "roic_pct": [
-     [
-      "FY2021",
-      37.44
-     ],
-     [
-      "FY2022",
-      49.32
-     ],
-     [
-      "FY2023",
-      32.02
-     ],
-     [
-      "FY2024",
-      38.49
-     ],
-     [
-      "FY2025",
-      51.02
-     ]
-    ],
-    "fcf_yield_pct": [
-     [
-      "FY2021",
-      1.77
-     ],
-     [
-      "FY2022",
-      3.94
-     ],
-     [
-      "FY2023",
-      2.06
-     ],
-     [
-      "FY2024",
-      3.78
-     ],
-     [
-      "FY2025",
-      3.33
-     ]
-    ]
-   },
-   "notes": "current 用台股 2330 口徑；歷史 PE/EV 來源 en.arincen.com TSM ratios（ADR/市值換算口徑，TTM PE 23.05 與台股 22.06、Finnhub 21.58 略有差異，為股價日與匯率/股數口徑）。ROIC 歷史 standard-equity.report（FY2025 51.02 與 stockanalysis 一致，FY2024 38.49 vs 38.45）；current ROIC 64.05 為 stockanalysis 口徑，他源約32.69-44.6，定義差異大，勿跨源比較。fcf_yield 歷史為 standard-equity 平均口徑，與 current 推導口徑不同。"
+  "stocks": {
+    "MU": {
+      "current": {
+        "pe": 6.3,
+        "forward_pe": 3.62,
+        "peg": 0.06,
+        "ev_ebitda": 4.31,
+        "fcf_yield_pct": 13.55,
+        "roic_pct": 142.2,
+        "period": "TTM 至 2026-12（FY2027 Q1）",
+        "source": "stockanalysis.com MU statistics/ratios，擷取約 2026-12-30/31；fcf_yield 由 EV/FCF 7.38 推導"
+      },
+      "history": {
+        "pe": [
+          [
+            "FY2022",
+            7.34
+          ],
+          [
+            "FY2023",
+            null
+          ],
+          [
+            "FY2024",
+            135.74
+          ],
+          [
+            "FY2025",
+            15.94
+          ],
+          [
+            "FY2026",
+            12.71
+          ]
+        ],
+        "ev_ebitda": [
+          [
+            "FY2022",
+            3.74
+          ],
+          [
+            "FY2023",
+            35.61
+          ],
+          [
+            "FY2024",
+            12.47
+          ],
+          [
+            "FY2025",
+            7.67
+          ],
+          [
+            "FY2026",
+            9.62
+          ]
+        ],
+        "roic_pct": [
+          [
+            "FY2022",
+            19.41
+          ],
+          [
+            "FY2023",
+            -7.39
+          ],
+          [
+            "FY2024",
+            1.66
+          ],
+          [
+            "FY2025",
+            15.76
+          ],
+          [
+            "FY2026",
+            106.76
+          ]
+        ],
+        "fcf_yield_pct": []
+      },
+      "notes": "交叉核對：arincen TTM PE 6.06（股價680.02/EPS112.29，至2026-12-03）、EV/EBITDA 4.55；Finnhub PE 6.77。差異來自股價日與 EPS/EBITDA 定義。FY2023 虧損 PE 無意義=null。PEG 0.06 為周期高點盈餘暴增下數字，解讀價值低。ROIC 定義各家差異大（他源 TTM 約53%），此處用 stockanalysis 口徑。歷史來源 en.arincen.com MU ratios（2026-12-24更新）。"
+    },
+    "NVDA": {
+      "current": {
+        "pe": 14.49,
+        "forward_pe": 9.34,
+        "peg": 0.2,
+        "ev_ebitda": 13.18,
+        "fcf_yield_pct": 4.64,
+        "roic_pct": 134.17,
+        "period": "TTM 至 2026-10（FY2027 Q3），2026-12-31 收盤",
+        "source": "stockanalysis.com NVDA statistics，2026-12-31；fcf_yield 由 EV/FCF 21.56 推導"
+      },
+      "history": {
+        "pe": [
+          [
+            "FY2022",
+            62.68
+          ],
+          [
+            "FY2023",
+            109.09
+          ],
+          [
+            "FY2024",
+            51.83
+          ],
+          [
+            "FY2025",
+            39.9
+          ],
+          [
+            "FY2026",
+            37.83
+          ]
+        ],
+        "ev_ebitda": [
+          [
+            "FY2022",
+            54.72
+          ],
+          [
+            "FY2023",
+            81.05
+          ],
+          [
+            "FY2024",
+            43.45
+          ],
+          [
+            "FY2025",
+            33.78
+          ],
+          [
+            "FY2026",
+            31.43
+          ]
+        ],
+        "roic_pct": [
+          [
+            "FY2022",
+            65.31
+          ],
+          [
+            "FY2023",
+            29.3
+          ],
+          [
+            "FY2024",
+            118.71
+          ],
+          [
+            "FY2025",
+            190.56
+          ],
+          [
+            "FY2026",
+            136.01
+          ]
+        ],
+        "fcf_yield_pct": []
+      },
+      "notes": "財年至1月底（FY2026=2026-01-25止）。arincen TTM PE 14.61、EV/EBITDA 11.67（2026-12-26擷取），與 stockanalysis 差異為股價日/EBITDA定義。歷史 PE/EV 來源 en.arincen.com NVDA ratios；ROIC 來源 stockanalysis ratios。"
+    },
+    "TSLA": {
+      "current": {
+        "pe": 428.48,
+        "forward_pe": 183.1,
+        "peg": 5.29,
+        "ev_ebitda": 147.75,
+        "fcf_yield_pct": 0.22,
+        "roic_pct": 4.82,
+        "period": "TTM 至 2026-09，2026-12-31 收盤",
+        "source": "stockanalysis.com TSLA statistics，2026-12-31；fcf_yield 由 EV/FCF 457.53 推導"
+      },
+      "history": {
+        "pe": [
+          [
+            "FY2021",
+            188.86
+          ],
+          [
+            "FY2022",
+            30.64
+          ],
+          [
+            "FY2023",
+            52.57
+          ],
+          [
+            "FY2024",
+            181.08
+          ],
+          [
+            "FY2025",
+            376.22
+          ]
+        ],
+        "ev_ebitda": [
+          [
+            "FY2021",
+            107.39
+          ],
+          [
+            "FY2022",
+            21.49
+          ],
+          [
+            "FY2023",
+            52.83
+          ],
+          [
+            "FY2024",
+            87.61
+          ],
+          [
+            "FY2025",
+            123.13
+          ]
+        ],
+        "roic_pct": [
+          [
+            "FY2021",
+            28.75
+          ],
+          [
+            "FY2022",
+            48.12
+          ],
+          [
+            "FY2023",
+            24.18
+          ],
+          [
+            "FY2024",
+            12.85
+          ],
+          [
+            "FY2025",
+            6.65
+          ]
+        ],
+        "fcf_yield_pct": []
+      },
+      "notes": "TTM 淨利大幅下滑使 PE/EV倍數極高，倍數對盈餘小幅變動非常敏感。arincen TTM PE 391.30、EV/EBITDA 133.36（2026-12-29，股價387.39），差異為股價日。歷史來源 en.arincen.com TSLA ratios；ROIC stockanalysis ratios。"
+    },
+    "GOOGL": {
+      "current": {
+        "pe": 14.95,
+        "forward_pe": 20.74,
+        "peg": 1.31,
+        "ev_ebitda": 18.61,
+        "fcf_yield_pct": 0.57,
+        "roic_pct": 28.73,
+        "period": "TTM 至 2026-09，2026-12-29 擷取",
+        "source": "stockanalysis.com GOOGL statistics，2026-12-29；fcf_yield 由 EV/FCF 174.83 推導"
+      },
+      "history": {
+        "pe": [
+          [
+            "FY2021",
+            25.44
+          ],
+          [
+            "FY2022",
+            19.22
+          ],
+          [
+            "FY2023",
+            23.91
+          ],
+          [
+            "FY2024",
+            23.29
+          ],
+          [
+            "FY2025",
+            28.69
+          ]
+        ],
+        "ev_ebitda": [
+          [
+            "FY2021",
+            18.76
+          ],
+          [
+            "FY2022",
+            13.63
+          ],
+          [
+            "FY2023",
+            18.04
+          ],
+          [
+            "FY2024",
+            17.24
+          ],
+          [
+            "FY2025",
+            21.15
+          ]
+        ],
+        "roic_pct": [
+          [
+            "FY2021",
+            51.89
+          ],
+          [
+            "FY2022",
+            40.23
+          ],
+          [
+            "FY2023",
+            38.74
+          ],
+          [
+            "FY2024",
+            40.64
+          ],
+          [
+            "FY2025",
+            34.91
+          ]
+        ],
+        "fcf_yield_pct": []
+      },
+      "notes": "注意定義衝突：arincen TTM EV/EBITDA 10.50，與 stockanalysis 18.61 差異大，疑 EBITDA 是否含投資收益等非營業項目定義不同；current 用 stockanalysis，history 用 arincen，兩者不可直接比較。TTM 淨利含大額非營業收益使 PE 偏低、forward PE 反而較高。歷史來源 en.arincen.com GOOGL ratios；ROIC stockanalysis ratios（財年末 TTM 值）。"
+    },
+    "SPCX": {
+      "current": {
+        "pe": null,
+        "forward_pe": 49.15,
+        "peg": null,
+        "ev_ebitda": 170.02,
+        "fcf_yield_pct": null,
+        "roic_pct": null,
+        "period": "TTM 至 2026-09，2026-12-31 收盤；2026-06-12 上市",
+        "source": "stockanalysis.com SPCX statistics，擷取約 2026-12-31"
+      },
+      "history": {
+        "pe": [
+          [
+            "FY2024",
+            579.5
+          ],
+          [
+            "FY2025",
+            null
+          ]
+        ],
+        "ev_ebitda": [
+          [
+            "FY2024",
+            139.42
+          ],
+          [
+            "FY2025",
+            109.37
+          ]
+        ],
+        "roic_pct": [],
+        "fcf_yield_pct": []
+      },
+      "notes": "TTM 淨虧損（-3.43B USD），PE=n/a=null；FCF 為負，fcf_yield 不列。歷史倍數為 en.arincen.com 上市前財年重構值（非當時交易倍數，市值基礎不明），僅供參考；ROIC 無可靠來源=null。forward PE 為分析師預估基礎。"
+    },
+    "ANT": {
+      "current": {
+        "pe": null,
+        "forward_pe": 357.04,
+        "peg": null,
+        "ev_ebitda": null,
+        "fcf_yield_pct": null,
+        "roic_pct": null,
+        "period": "TTM 至 2026-09，2026-11-19 上市，擷取 2026-12-28 前後",
+        "source": "stockanalysis.com ANT statistics（PE n/a）；forward_pe 為 Seeking Alpha non-GAAP 預估口徑"
+      },
+      "history": {
+        "pe": [],
+        "ev_ebitda": [],
+        "roic_pct": [],
+        "fcf_yield_pct": []
+      },
+      "notes": "TTM 大額虧損、EBITDA 為負（各源定義差異大），PE/EV-EBITDA 無意義=null；FCF 各源正負衝突（stockanalysis EV/FCF 421.48 vs 他源 FCF -40.8B），不列 fcf_yield。上市僅約6週，無財年倍數歷史；ROIC 無可靠來源。"
+    },
+    "2330": {
+      "current": {
+        "pe": 22.06,
+        "forward_pe": 15.08,
+        "peg": 0.42,
+        "ev_ebitda": 14.63,
+        "fcf_yield_pct": 2.8,
+        "roic_pct": 64.05,
+        "period": "TTM 至 2026-09，2026-12-31 收盤（TWD）",
+        "source": "stockanalysis.com TPE:2330 statistics，2026-12-31；fcf_yield 由 EV/FCF 35.69 推導"
+      },
+      "history": {
+        "pe": [
+          [
+            "FY2021",
+            26.0
+          ],
+          [
+            "FY2022",
+            10.34
+          ],
+          [
+            "FY2023",
+            19.73
+          ],
+          [
+            "FY2024",
+            28.67
+          ],
+          [
+            "FY2025",
+            28.74
+          ]
+        ],
+        "ev_ebitda": [
+          [
+            "FY2021",
+            15.52
+          ],
+          [
+            "FY2022",
+            7.14
+          ],
+          [
+            "FY2023",
+            10.53
+          ],
+          [
+            "FY2024",
+            16.4
+          ],
+          [
+            "FY2025",
+            17.39
+          ]
+        ],
+        "roic_pct": [
+          [
+            "FY2021",
+            37.44
+          ],
+          [
+            "FY2022",
+            49.32
+          ],
+          [
+            "FY2023",
+            32.02
+          ],
+          [
+            "FY2024",
+            38.49
+          ],
+          [
+            "FY2025",
+            51.02
+          ]
+        ],
+        "fcf_yield_pct": [
+          [
+            "FY2021",
+            1.77
+          ],
+          [
+            "FY2022",
+            3.94
+          ],
+          [
+            "FY2023",
+            2.06
+          ],
+          [
+            "FY2024",
+            3.78
+          ],
+          [
+            "FY2025",
+            3.33
+          ]
+        ]
+      },
+      "notes": "current 用台股 2330 口徑；歷史 PE/EV 來源 en.arincen.com TSM ratios（ADR/市值換算口徑，TTM PE 23.05 與台股 22.06、Finnhub 21.58 略有差異，為股價日與匯率/股數口徑）。ROIC 歷史 standard-equity.report（FY2025 51.02 與 stockanalysis 一致，FY2024 38.49 vs 38.45）；current ROIC 64.05 為 stockanalysis 口徑，他源約32.69-44.6，定義差異大，勿跨源比較。fcf_yield 歷史為 standard-equity 平均口徑，與 current 推導口徑不同。"
+    },
+    "MSFT": {
+      "current": {
+        "pe": 23.88,
+        "forward_pe": 22.01,
+        "peg": 1.34,
+        "ev_ebitda": 16.85,
+        "fcf_yield_pct": 1.73,
+        "roic_pct": 28.45,
+        "period": "TTM 至 2026-09，2026-12-31 收盤擷取",
+        "source": "stockanalysis.com MSFT statistics，2027-01-01 擷取（2026-12-31 收盤 457.31）；fcf_yield 由 EV/FCF 57.80 推導"
+      },
+      "history": {
+        "pe": [
+          [
+            "FY2021",
+            33.37
+          ],
+          [
+            "FY2022",
+            26.47
+          ],
+          [
+            "FY2023",
+            35.04
+          ],
+          [
+            "FY2024",
+            38.51
+          ],
+          [
+            "FY2025",
+            36.31
+          ],
+          [
+            "FY2026",
+            20.72
+          ]
+        ],
+        "ev_ebitda": [
+          [
+            "FY2021",
+            24.81
+          ],
+          [
+            "FY2022",
+            19.85
+          ],
+          [
+            "FY2023",
+            24.54
+          ],
+          [
+            "FY2024",
+            26.11
+          ],
+          [
+            "FY2025",
+            23.6
+          ],
+          [
+            "FY2026",
+            13.87
+          ]
+        ],
+        "roic_pct": [
+          [
+            "FY2022",
+            61.87
+          ],
+          [
+            "FY2023",
+            45.6
+          ],
+          [
+            "FY2024",
+            38.47
+          ],
+          [
+            "FY2025",
+            32.48
+          ],
+          [
+            "FY2026",
+            29.25
+          ]
+        ],
+        "fcf_yield_pct": []
+      },
+      "notes": "財年至 6 月底（FY2026 止於 2026-06-30）。歷史 PE/EV-EBITDA 來源 en.arincen.com MSFT ratios（財年末市值口徑，FY2026 倍數偏低與該時點股價有關）；ROIC 來源 stockanalysis ratios。arincen TTM PE 23.80、EV/EBITDA 15.54，與 stockanalysis current 23.88/16.85 接近，EV/EBITDA 差異疑 EBITDA 定義不同。FCF yield 歷史 arincen 為 FCF/市值口徑（FY2026 2.42%），與本檔 FCF/EV 口徑不同，故不列入歷史。2027-01-01 新增至每日名單。"
+    }
   }
- }
 }

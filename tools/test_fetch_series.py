@@ -4,7 +4,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from fetch_series import aggregate_yearly, SYMBOL_MAP
+from fetch_series import aggregate_yearly, yahoo_symbol_for
 
 passed = failed = 0
 
@@ -27,9 +27,13 @@ check("yearly empty", aggregate_yearly([]) == [])
 check("yearly single", aggregate_yearly([["2026-11-19", 83.0]]) == [["2026-11-19", 83.0]])
 check("yearly unsorted input",
       aggregate_yearly([["2025-12-31", 20.0], ["2025-01-31", 11.0]]) == [["2025-12-31", 20.0]])
-check("symbol map 11", len(SYMBOL_MAP) == 11)
-check("tw suffix", SYMBOL_MAP["2330"] == "2330.TW" and SYMBOL_MAP["00406A"] == "00406A.TW")
-check("us as-is", SYMBOL_MAP["MU"] == "MU" and SYMBOL_MAP["ANT"] == "ANT")
+check("tw suffix by market", yahoo_symbol_for({"symbol":"2330","market":"台股"}) == "2330.TW"
+      and yahoo_symbol_for({"symbol":"00406A","market":"台股"}) == "00406A.TW")
+check("tw suffix by digit", yahoo_symbol_for({"symbol":"2317"}) == "2317.TW")
+check("us as-is", yahoo_symbol_for({"symbol":"MU","market":"美股"}) == "MU"
+      and yahoo_symbol_for({"symbol":"MSFT","market":"美股"}) == "MSFT")
+check("explicit suffix kept", yahoo_symbol_for({"symbol":"2330.TW"}) == "2330.TW")
+check("empty symbol", yahoo_symbol_for({"symbol":""}) is None)
 
 print(f"RESULT passed={passed} failed={failed}")
 sys.exit(1 if failed else 0)
