@@ -12,7 +12,7 @@ import json
 import os
 import sys
 
-ETF_SYMBOLS = {"0050", "00878", "00919", "00406A"}
+ETF_SYMBOLS = {"QQQ", "0050", "00878", "00919", "00406A"}
 
 
 def merge(report, valuation_seed):
