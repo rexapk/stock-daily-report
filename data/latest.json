@@ -1,7 +1,7 @@
 {
-  "date": "2027-01-01",
-  "updated_at": "2027-01-01 09:01 Asia/Taipei",
-  "headline": "台股、美股元旦休市，以下為 2026-12-31 封關收盤；下個交易日 1/4。MU 連九跌、ANT 跌 5.65%、台積電法說前大摩維持目標價。",
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02 09:01 Asia/Taipei",
+  "headline": "週末休市，收盤仍為 2026-12-31 封關價，下個交易日 1/4。Tesla Q4 交車預計今日美東公布、ANT 1/5 解鎖、00406A 1/4 除息 0.138 元。",
   "stocks": [
     {
       "symbol": "MU",
@@ -14,18 +14,18 @@
       "sections": [
         {
           "title": "新聞與產業",
-          "body": "連九個交易日下跌、累計約 -20%（Asset Management News）。TrendForce 12/29 預估 2027 Q1 傳統 DRAM 合約價 +3%～+8%（漲幅較 Q4 +10%～+15% 放緩）、NAND -3%～-8%；美國防部 12/29 將長鑫存儲 CXMT 移出軍工關聯名單（保留再列入可能），美國晶片出口新法 1/1 生效，市場重估記憶體高毛利持續性（Markets.com、TrendForce）。"
+          "body": "過去 24 小時無新公司公告。Motley Fool 1/1、TIKR 回顧：TrendForce 預估 2027 Q1 傳統 DRAM 合約價 +3%～+8%（較 Q4 +10%～+15% 放緩）、NAND -3%～-8%；CXMT 已被美國防部移出軍工關聯名單。支撐面：2027 年 HBM 售罄、多年合約積壓約 1,720 億美元、FY2027 剩餘產量逾 80% 已簽約（公司 12/17 法說轉述）。"
         },
         {
           "title": "分析師報告",
-          "body": "過去 24 小時無新評級；BofA 12/18 維持 Buy、目標價 1,100 美元；FactSet 57 位分析師 91% Buy、平均目標價 1,331.77 美元（轉述）。"
+          "body": "無新評級調整；FactSet 57 位分析師 91% Buy、平均目標價 1,331.77 美元（轉述）。"
         },
         {
           "title": "總結與觀察",
-          "body": "財報與合約支撐仍在，股價反映價格漲幅放緩與 CXMT 競爭風險。"
+          "body": "價格漲幅放緩與 CXMT 競爭是壓抑因素，HBM 與合約能見度是支撐，1/4 開盤看連跌是否止步。"
         }
       ],
-      "sources": "Finnhub、Asset Management News、TrendForce、Markets.com、BofA、FactSet",
+      "sources": "Finnhub、Motley Fool、TIKR、TrendForce、FactSet",
       "series": {
         "weekly": [
           [
@@ -1208,18 +1208,18 @@
       "sections": [
         {
           "title": "新聞與產業",
-          "body": "無重大新公告或新評級；本週焦點客戶自研 AI 晶片/TPU 替代與 1/1 出口法生效（Money Morning）。"
+          "body": "美國出口管制現代化法 1/1 生效，先進 Blackwell 晶片售中受限。Motley Fool 1/1 引 Reuters：Alphabet 2027 年 TPU 產能可望與 NVIDIA 相當並擴大第三方銷售，分析師估第三方銷售 500～1,300 億美元（估計值，不確定）。"
         },
         {
           "title": "分析師報告",
-          "body": "過去 24 小時無新評級調整。"
+          "body": "無新評級調整；Yorkville Ives 的 Dan Ives 稱晶片股超賣、中國相關營收風險 15%～20% 已反映在股價（CNBC，經 Die Signal 轉述）；FactSet 72 位分析師 78% 看多、平均目標價 223.88 美元（轉述）。"
         },
         {
           "title": "總結與觀察",
-          "body": "隨 AI 股修正，無單一公司利空。"
+          "body": "短線看出口管制實際執行與 1 月下旬雲端業者資本支出指引，TPU 替代是 2028 年後的中期變數。"
         }
       ],
-      "sources": "Finnhub、Money Morning",
+      "sources": "Finnhub、Motley Fool、Die Signal/CNBC、FactSet（轉述）",
       "series": {
         "weekly": [
           [
@@ -2342,18 +2342,18 @@
       "sections": [
         {
           "title": "新聞與產業",
-          "body": "NHTSA 車門把手調查擴大至約 370 萬輛（Money Morning）。"
+          "body": "Q4 與全年 2026 交車數字預計今日（1/2 美東）公布，截至台北今早尚未發布。Tesla 彙整 28 位分析師共識：Q4 交車 481,871 輛（年增約 15%）、全年 1,805,986 輛；Q4 需達 483,901 輛才破 2023 年全年紀錄。"
         },
         {
           "title": "分析師報告",
-          "body": "Baird 12/30 重申 Neutral（MarketBeat）；Deutsche Bank、JPMorgan 上修 Q4 交車預估至約 49.5 萬、49.6 萬輛（Unhidea 12/31）。"
+          "body": "無新評級調整；交車預估分歧：Deutsche Bank 約 49.5 萬、JPMorgan 約 49.6 萬、Goldman Sachs 約 51 萬輛（轉述）。"
         },
         {
           "title": "總結與觀察",
-          "body": "交車數字與調查進展是下週焦點。"
+          "body": "今日交車數字是週末最大變數，1/4 開盤直接反映；交車不代表獲利，財報在 1 月下旬。"
         }
       ],
-      "sources": "Finnhub、Money Morning、MarketBeat、Unhidea",
+      "sources": "Finnhub、Reuters、Tesla 公司彙整共識（12/29）",
       "series": {
         "weekly": [
           [
@@ -3432,18 +3432,18 @@
       "sections": [
         {
           "title": "新聞與產業",
-          "body": "Alphabet 揭露聖誕期間 Gemini 4 程式碼遭竊、已申報重大資安事件，稱未發現模型竄改或客戶資料外洩（Money Morning）。"
+          "body": "TPU 2027 年產能可望與 NVIDIA 相當、擴大第三方銷售（Reuters，經 Motley Fool 1/1 轉述）；昨日已報的 Gemini 資安事件無新進展。"
         },
         {
           "title": "分析師報告",
-          "body": "Yorkville Ives 12/30 Outperform、目標價 400 美元（MarketBeat，轉述）。"
+          "body": "無新評級調整；Morningstar 12/24 將 Alphabet 列入低估 AI 股，Forbes 五位基金經理 2027 首選中 Alphabet 是唯一七巨頭（財聯社 1/1 轉述）；Yorkville Ives 12/30 Outperform、目標價 400 美元（轉述）。"
         },
         {
           "title": "總結與觀察",
-          "body": "資安事件為主要雜音，營運面暫無新財測。"
+          "body": "TPU 外售是新成長敘事，資安事件與 AI 資本支出回收仍是雜音。"
         }
       ],
-      "sources": "Finnhub、Money Morning、MarketBeat",
+      "sources": "Finnhub、Motley Fool/Reuters、財聯社轉述 Morningstar/Forbes",
       "series": {
         "weekly": [
           [
@@ -4546,18 +4546,18 @@
       "sections": [
         {
           "title": "新聞與產業",
-          "body": "2026 全年約跌 4.4%，為 2022 年以來首見年跌（Longbridge/Benzinga 12/31）。FY2027 Q1（2026-09 季）營收年增 19%、Azure 年增 48%（固定匯率），Q2 Azure 指引年增 49–50%，商業在手訂單約 6,770 億美元；但 12 月季資本支出指引逾 500 億美元、全年約 1,700 億美元，市場擔心 AI 投資回收與 OpenAI 2,500 億美元 Azure 承諾的融資不確定性（TipRanks、Frontier Picks 12/30–31 彙整）。下次財報預估 2027-01-27（stockanalysis）。"
+          "body": "無新公司公告。Dan Ives 稱微軟為 2027 年首選，預期雲端業者 1 月下旬公布 2027 年資本支出合計約 1.5 兆美元（CNBC，經 Die Signal 轉述）；下次財報預估 1 月下旬（約 1/27，日期未正式確認）。"
         },
         {
           "title": "分析師報告",
-          "body": "Yorkville Ives 的 Dan Ives 12/31 稱其為被低估的大型股，估值區間 600–700 美元（CNBC，經 TipRanks 轉述）；Citigroup 12/18 下修目標價 680→650 美元、維持 Buy；Tigress Financial 12/8 上修 690→710 美元、Buy（Benzinga 經 Longbridge 轉述）。TipRanks 共識 Strong Buy、平均目標價 637.62 美元（39 位分析師，轉述）。"
+          "body": "無新評級調整；Ives 正式目標價 615 美元、口頭提 600～700 美元區間（轉述）；TipRanks 共識 Strong Buy、平均目標價 637.62 美元（轉述）。"
         },
         {
           "title": "總結與觀察",
-          "body": "Azure 高成長與在手訂單支撐基本面，股價壓力來自資本支出強度與 OpenAI 承諾兌現風險；1/27 財報的 Azure 成長與資本支出指引是關鍵。2027-01-01 起加入每日名單。"
+          "body": "Azure 成長與在手訂單支撐，資本支出強度與 OpenAI 承諾兌現是股價壓力來源。"
         }
       ],
-      "sources": "Yahoo Finance、stockanalysis.com、TipRanks、Longbridge/Benzinga、Frontier Picks",
+      "sources": "Finnhub、CNBC/Yorkville Ives、TipRanks",
       "series": {
         "weekly": [
           [
@@ -5740,18 +5740,18 @@
       "sections": [
         {
           "title": "新聞與產業",
-          "body": "追蹤 Nasdaq-100 指數（約 100 檔 Nasdaq 非金融大型股，科技權重高）。2026 最後交易日隨大型科技與半導體股下跌 1.06%，主因油價大漲、2027 年 Fed 可能再升息的預期（12/8–9 FOMC 會議紀要）及 AI 資本支出疑慮；前四大持股 Apple、Microsoft、NVIDIA、Amazon 當日跌約 1–2%，MU、AMD 跌逾 2%（TipRanks 12/31）。Nasdaq-100 2026 全年約漲 8%（SCMP 12/31），但 QQQ 距 2026-10-06 歷史高點收盤 759.66 美元約低 12.8%（stockanalysis/Finnhub 彙整）。前十大持股權重約 45.8%（Stock Rover 2026-12-27），集中度高。"
+          "body": "無重大消息；休市期間無新淨值。GuruFocus 1/1 報 12/30 持股異動為全數加碼、無賣出（申報彙整）。"
         },
         {
           "title": "配息/折溢價/淨值",
-          "body": "費用率 0.18%/年（stockanalysis）。季配息，近 12 個月配息合計 3.48 美元、殖利率約 0.53%（stockanalysis，2026-12-31）；最近一期每股 1.18121 美元，除息日 2026-12-21、發放日 2027-01-11。折溢價約 -0.02%（微幅折價，Vantage Portfolios 快照，期間為 2026-09-30 申報資料，非即時值）。"
+          "body": "最近一期每股配息 1.18121 美元，除息日 2026-12-21、發放日 2027-01-11；折溢價約 -0.02% 為 2026-09-30 申報快照，非即時值。費用率 0.18%/年。"
         },
         {
           "title": "總結與觀察",
-          "body": "大型科技集中型 ETF，漲跌主要由前幾大持股與利率預期驅動；配息殖利率低，報酬以資本利得為主。觀察重點：Fed 2027 利率路徑、AI 資本支出回收疑慮與前十大持股財報。2027-01-01 起加入每日名單。"
+          "body": "隨大型科技與利率預期波動，1/4 看 Tesla 交車與晶片股反應。"
         }
       ],
-      "sources": "stockanalysis.com、TipRanks、SCMP、Stock Rover、Vantage Portfolios、Finnhub",
+      "sources": "Finnhub、GuruFocus、stockanalysis.com",
       "series": {
         "weekly": [
           [
@@ -6793,18 +6793,18 @@
       "sections": [
         {
           "title": "新聞與產業",
-          "body": "12/31 推出 Grok 5 beta（GuruFocus）；NYT 12/30 報導 SpaceX 工程師曾用 Anthropic Claude 訓練 Grok、Musk 反駁，雙方未宣布變更最高 1,205 億美元算力合約（TipRanks）。"
+          "body": "與 Anthropic 算力合約（至 2029 年最高約 1,200 億美元、Anthropic 占上季營收逾 1/3）初始鎖定期分別於 2027 年 1 月與 3 月屆滿，之後任一方可提前 90 天書面終止，尚未宣布終止（招股文件，經 The Rundown 轉述）。發射：Starlink Group 15-19 原訂 1/2 已延至 1 月待定，USSF-494 不早於 1/8（排程彙整，日期可能再變）。"
         },
         {
           "title": "分析師報告",
-          "body": "Jefferies 維持 Buy、目標價 210 美元（TradingView，轉述）。"
+          "body": "無新評級調整；Jefferies Buy、目標價 210 美元（轉述）。"
         },
         {
           "title": "總結與觀察",
-          "body": "股價止跌，Grok 5 與 Anthropic 合約關係是觀察點。"
+          "body": "Anthropic 合約終止窗口與發射排程是 1 月觀察點。"
         }
       ],
-      "sources": "Finnhub/StockAnalysis、GuruFocus、TipRanks、TradingView",
+      "sources": "Finnhub、The Rundown/Bloomberg（轉述）、發射排程彙整",
       "series": {
         "weekly": [
           [
@@ -7018,18 +7018,18 @@
       "sections": [
         {
           "title": "新聞與產業",
-          "body": "Claude Desktop 被指未揭露將對話標題傳給防詐廠商 Sift，引發隱私疑慮；執行長 Amodei 表示 2027 安全優先、即使放慢模型開發（TheCoinRepublic、GuruFocus）；1/5 最多 3.03 億股解鎖可售（招股文件轉述）。"
+          "body": "解鎖在即：1/5 最多 3.03 億股可售，之後 1/19、2/2 各最多 3.53 億股（招股文件轉述）；與 SpaceX 的 Claude 蒸餾爭議及對話標題隱私事件無新進展。12/15 同規模解鎖當日股價曾漲 4.9%（歷史參考，不代表本次）。"
         },
         {
           "title": "分析師報告",
-          "body": "Rosenblatt 上修目標價 145→165 美元、維持 Buy（TradingView，轉述）。"
+          "body": "無新評級調整；Rosenblatt Buy、目標價上修至 165 美元（轉述）。"
         },
         {
           "title": "總結與觀察",
-          "body": "隱私爭議加解鎖在即，短線波動風險高。"
+          "body": "1/5 解鎖賣壓是下週最大變數，隱私與合約爭議未解。"
         }
       ],
-      "sources": "Finnhub/StockAnalysis、TheCoinRepublic、GuruFocus、TradingView",
+      "sources": "Finnhub、Motley Fool、招股文件（轉述）、Rosenblatt",
       "series": {
         "weekly": [
           [
@@ -7113,18 +7113,18 @@
       "sections": [
         {
           "title": "新聞與產業",
-          "body": "1/14 法說前，市場關注 2027 年展望。"
+          "body": "1/14 法說前法人推演三情境：基本情境（機率 60%）2027 年資本支出 800～850 億美元、Q1 營收季增 0%～5%（經濟日報 1/2 轉述法人）。"
         },
         {
           "title": "分析師報告",
-          "body": "摩根士丹利維持加碼/優於大盤、目標價 3,088 元，預估 2027 美元營收年增約 38%、毛利率 66%～68%、資本支出約 830 億美元（TVBS 12/31 轉述大摩）。"
+          "body": "無新評級調整；摩根士丹利維持優於大盤、目標價 3,088 元，預估 2027 年美元營收年增約 38%、毛利率 66%～68%、資本支出 830 億美元（轉述）。"
         },
         {
           "title": "總結與觀察",
-          "body": "封關日拖累大盤，法說展望是 1 月關鍵。"
+          "body": "法說的資本支出與 AI 展望是 1 月台股關鍵分水嶺。"
         }
       ],
-      "sources": "證交所（經經濟日報）、TVBS",
+      "sources": "證交所、經濟日報、工商時報、摩根士丹利（轉述）",
       "series": {
         "weekly": [
           [
@@ -8264,14 +8264,14 @@
       "sections": [
         {
           "title": "配息/折溢價/淨值",
-          "body": "無新配息公告。"
+          "body": "2027 年 1 月除息日截至 12/30 尚未公告（2026 年為 1/22 除息、每單位 1 元）；無新配息公告。"
         },
         {
           "title": "總結與觀察",
-          "body": "隨封關小幅收黑。"
+          "body": "無重大消息，隨台股 1/4 開盤。"
         }
       ],
-      "sources": "Finnhub/證交所",
+      "sources": "證交所、經理人彙整",
       "series": {
         "weekly": [
           [
@@ -8692,7 +8692,7 @@
           ],
           [
             "2026-12-27",
-            91.5
+            90.9
           ],
           [
             "2026-12-31",
@@ -9277,14 +9277,14 @@
       "sections": [
         {
           "title": "配息/折溢價/淨值",
-          "body": "無新配息公告。"
+          "body": "季配息，下次除息依歷史推估在 2027 年 2 月，尚未公告；無新配息公告。"
         },
         {
           "title": "總結與觀察",
-          "body": "隨封關小幅收黑。"
+          "body": "無重大消息，隨台股 1/4 開盤。"
         }
       ],
-      "sources": "Finnhub/Goodinfo",
+      "sources": "證交所、ETF 配息日曆彙整",
       "series": {
         "weekly": [
           [
@@ -9705,7 +9705,7 @@
           ],
           [
             "2026-12-27",
-            28.42
+            28.35
           ],
           [
             "2026-12-31",
@@ -10070,14 +10070,14 @@
       "sections": [
         {
           "title": "配息/折溢價/淨值",
-          "body": "估計淨值約 26.09、溢價約 +0.42%，2026 全年配息合計 4.13 元（工商時報、TWSE MIS 轉述）；無新配息公告。"
+          "body": "季配息，下次除息依歷史推估在 2027 年 3 月，尚未公告；12/31 估計淨值約 26.09 元、溢價約 +0.42%（轉述）。"
         },
         {
           "title": "總結與觀察",
-          "body": "小幅收黑，溢價不高。"
+          "body": "無重大消息，溢價不高。"
         }
       ],
-      "sources": "Finnhub、工商時報、TWSE MIS",
+      "sources": "證交所、工商時報、ETF 配息日曆彙整",
       "series": {
         "weekly": [
           [
@@ -10498,7 +10498,7 @@
           ],
           [
             "2026-12-27",
-            26.37
+            26.2
           ],
           [
             "2026-12-31",
@@ -10747,14 +10747,14 @@
       "sections": [
         {
           "title": "配息/折溢價/淨值",
-          "body": "12/31 外資賣超約 24,817 張（HaoEnjoy 彙整證交所）；無新配息公告。"
+          "body": "1/4 除息，每單位配息 0.138 元、發放日 1/28，除息參考價 6.13 元、殖利率約 2.2%（鉅亨網 1/1；昨日報告誤記為無公告，特此更正）。最後買進日為 12/31，1/4 買進領不到本次配息。"
         },
         {
           "title": "總結與觀察",
-          "body": "逆勢小漲但外資賣壓明顯。"
+          "body": "1/4 開盤價將反映除息調整，看填息表現。"
         }
       ],
-      "sources": "Finnhub、HaoEnjoy 彙整證交所",
+      "sources": "鉅亨網、證交所除息預告彙整",
       "series": {
         "weekly": [
           [
@@ -10879,7 +10879,7 @@
           ],
           [
             "2026-12-27",
-            6.25
+            6.27
           ],
           [
             "2026-12-31",
@@ -10918,8 +10918,8 @@
         ],
         "yearly": [
           [
-            "2026-12-30",
-            6.25
+            "2026-12-31",
+            6.27
           ]
         ]
       },
@@ -10927,6 +10927,6 @@
     }
   ],
   "series_source": "Yahoo Finance",
-  "series_updated": "2027-01-01",
+  "series_updated": "2027-01-02",
   "valuation_as_of": "2027-01-01"
 }
